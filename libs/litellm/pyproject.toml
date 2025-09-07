@@ -1,0 +1,23 @@
+[project]
+name = "litellm"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "nguyen.do.minh.tien", email = "nguyen.do.minh.tien@sun-asterisk.com" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "base",
+    "dotenv>=0.9.9",
+    "httpx==0.27.0",
+    "logger",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.uv.sources]
+base = { workspace = true }
+logger = { workspace = true }

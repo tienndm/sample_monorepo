@@ -1,0 +1,29 @@
+[project]
+name = "sample-monorepo"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "base",
+    "litellm",
+    "logger",
+]
+
+[tool.uv.workspace]
+members = [
+    "libs/base",
+    "libs/logger",
+    "libs/litellm",
+    "services/sample",
+]
+
+[tool.uv.sources]
+base = { workspace = true }
+logger = { workspace = true }
+litellm = { workspace = true }
+
+[dependency-groups]
+dev = [
+    "pre-commit>=4.3.0",
+]

@@ -1,0 +1,17 @@
+[project]
+name = "sample"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "nguyen.do.minh.tien", email = "nguyen.do.minh.tien@sun-asterisk.com" }
+]
+requires-python = ">=3.12"
+dependencies = []
+
+[project.scripts]
+sample = "sample:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
